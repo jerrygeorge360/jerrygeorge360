@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5f1">
-  <meta name="description" content="Jerry George is a software engineer working across Python backends, blockchain systems, payment integrations and AI infrastructure. Selected work and open-source contributions.">
+  <meta name="description" content="Jerry George builds MIRA, persistent memory for AI agents, and Poolit, shared recurring payments. Selected engineering projects, research and open-source contributions.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Jerry George — Software Engineer">
   <meta property="og:description" content="Building MIRA, persistent memory infrastructure for AI agents, and Poolit, shared recurring payments. Backend engineering and product development.">
@@ -64,7 +64,7 @@
           <span class="project-number">01</span>
           <div>
             <h3 class="project-name" id="mira-title"><a href="https://mira.ninja" target="_blank" rel="noopener noreferrer">MIRA</a></h3>
-            <p class="project-what">MIRA gives developers a memory layer for AI agents that need to work across sessions without replaying entire conversations. I designed the architecture around graph-based memory, hybrid retrieval, correction-aware facts and evidence-backed context reconstruction.</p>
+            <p class="project-what">AI agents lose context across sessions unless applications manage that context themselves. MIRA gives developers a persistent memory layer that reconstructs relevant context without replaying entire conversations. I designed its graph-based memory, hybrid retrieval and correction handling so agents can recall knowledge with supporting evidence.</p>
           </div>
           <div class="work-side"><span class="subhead">AI infrastructure</span>Python, FastAPI, SQLite, ChromaDB, MCP<strong>Technical lead &amp; architecture</strong></div>
           <a class="visit" href="https://mira.ninja" target="_blank" rel="noopener noreferrer" aria-label="Visit MIRA">↗</a>
@@ -73,7 +73,7 @@
           <span class="project-number">02</span>
           <div>
             <h3 class="project-name" id="poolit-title"><a href="https://poolit.site" target="_blank" rel="noopener noreferrer">Poolit</a></h3>
-            <p class="project-what">Poolit helps groups manage recurring shared expenses, starting with group and family subscription plans. I lead the backend and payment architecture, including contribution ledgers, bank-transfer collections, idempotent payment confirmation, reconciliation and payout workflows.</p>
+            <p class="project-what">Poolit helps groups collect and manage recurring shared payments, starting with subscription plans designed for multiple members. Instead of coordinating transfers and reminders manually, members contribute toward a shared payment. I lead the backend and payment architecture, including contribution ledgers, bank-transfer collections, idempotent confirmation, reconciliation and payouts.</p>
           </div>
           <div class="work-side"><span class="subhead">Fintech · In development</span>Payment APIs, virtual accounts, webhooks, transaction ledgers<strong>Backend &amp; payment architecture</strong></div>
           <a class="visit" href="https://poolit.site" target="_blank" rel="noopener noreferrer" aria-label="Visit Poolit">↗</a>
@@ -175,7 +175,7 @@
           <span class="chain-index">01 / Agent memory</span>
           <div>
             <h3><a href="https://github.com/jerrygeorge360/mira" target="_blank" rel="noopener noreferrer">MIRA</a></h3>
-            <p>I designed MIRA to separate an agent's memory from its model and chat history. Observations are stored with semantic, temporal, causal and entity relationships. Retrieval combines vector and keyword search with graph traversal; consolidation and correction handling help manage what the agent retains. Developers integrate through an API or MCP.</p>
+            <p>I designed MIRA to separate an agent's memory from its model and chat history. Observations are stored with semantic, temporal, causal and entity relationships. Retrieval supports hybrid vector and keyword search as well as graph-based exploration. Consolidation and correction handling help manage what the agent retains. Developers integrate through an API or MCP.</p>
             <span class="chain-stack">Python · FastAPI · LLM providers · ChromaDB · graph memory · MCP</span>
           </div>
           <a class="chain-link" href="https://github.com/jerrygeorge360/mira" target="_blank" rel="noopener noreferrer" aria-label="View MIRA project">Source ↗</a>
@@ -306,7 +306,7 @@
           <span class="section-no">05 / Experience</span>
           <div>
             <h2 id="experience-title" class="section-title">Professional <em>experience.</em></h2>
-            <p class="section-note">I've worked on production APIs, web applications and a range of client projects. Different systems, similar engineering questions.</p>
+            <p class="section-note">Production APIs, payment integrations, web applications and client software.</p>
           </div>
         </div>
         <div class="story-content">
@@ -344,7 +344,7 @@
         <div>
           <h2 id="about-title" class="section-title" style="margin-bottom:43px">Engineering <em>background.</em></h2>
           <div class="about-content">
-            <p class="about-statement">I studied mechanical engineering. These days, I write software—but the habit of <em>measuring, testing and figuring things out</em> has stayed with me.</p>
+            <p class="about-statement">I have a degree in mechanical engineering. My research involved sensor design, data collection and machine-learning calibration, alongside my work in software engineering.</p>
             <div>
               <p class="about-details">I've moved between client software, independently built products and developer tools. Some projects start with a client need; others begin because I want to understand how something works.</p>
               <p class="about-details" style="margin-top:16px">I'm particularly interested in the infrastructure that makes products reliable: how agents retain knowledge, how money moves between people, and how systems behave after deployment. I work from the architecture through to the <strong>whole product</strong>.</p>
