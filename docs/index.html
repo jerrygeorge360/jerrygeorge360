@@ -36,10 +36,10 @@
       </div>
       <h1 id="hero-heading" class="nameplate"><span>Jerry</span><span>George<span class="period">.</span></span></h1>
       <div class="hero-bottom">
-        <p class="hero-caption">From the underlying infrastructure<br>to the product people use.</p>
+        <p class="hero-caption">Backend engineering, system design<br>and product development.</p>
         <div>
-          <p class="hero-lede">I build products around hard engineering problems in <em>AI, payments and infrastructure.</em></p>
-          <p class="hero-desc">I'm currently building MIRA, a memory layer for AI agents, and Poolit, a platform for managing shared recurring payments. My work spans system architecture, backend engineering and taking products from an initial idea to deployment.</p>
+          <p class="hero-lede">I'm a software engineer building <em>AI infrastructure and payment systems.</em></p>
+          <p class="hero-desc">My current projects are MIRA, which gives AI agents persistent memory across sessions, and Poolit, which helps groups collect and manage recurring payments. I lead the technical work on both, from system design to implementation.</p>
           <div class="hero-links">
             <a class="text-link" href="#work">Selected work <span class="arrow" aria-hidden="true">↘</span></a>
             <a class="text-link muted" href="resume.html">Read my résumé <span class="arrow" aria-hidden="true">↗</span></a>
@@ -55,8 +55,8 @@
       <div class="section-title-row">
         <span class="section-no">01 / Selected work</span>
         <div>
-          <h2 id="work-title" class="section-title">What I'm <em>building.</em></h2>
-          <p class="section-note">A selection of products, infrastructure and open-source systems I've built or helped lead. My focus is on solving practical problems and building the systems that make those solutions work.</p>
+          <h2 id="work-title" class="section-title">Selected <em>projects.</em></h2>
+          <p class="section-note">Current products, production client work and open-source engineering projects.</p>
         </div>
       </div>
       <div class="work-list">
@@ -64,25 +64,25 @@
           <span class="project-number">01</span>
           <div>
             <h3 class="project-name" id="mira-title"><a href="https://mira.ninja" target="_blank" rel="noopener noreferrer">MIRA</a></h3>
-            <p class="project-what">AI agents often lose context between sessions or rely on increasingly long chat histories. I'm building MIRA as a persistent memory infrastructure that lets agents retain, update and retrieve relevant knowledge over time, with evidence behind what they recall.</p>
+            <p class="project-what">MIRA gives developers a memory layer for AI agents that need to work across sessions without replaying entire conversations. I designed the architecture around graph-based memory, hybrid retrieval, correction-aware facts and evidence-backed context reconstruction.</p>
           </div>
-          <div class="work-side"><span class="subhead">AI infrastructure</span>Python, FastAPI, SQLite, ChromaDB, Docker<strong>Technical lead &amp; architecture</strong></div>
+          <div class="work-side"><span class="subhead">AI infrastructure</span>Python, FastAPI, SQLite, ChromaDB, MCP<strong>Technical lead &amp; architecture</strong></div>
           <a class="visit" href="https://mira.ninja" target="_blank" rel="noopener noreferrer" aria-label="Visit MIRA">↗</a>
         </article>
         <article class="work-row" aria-labelledby="poolit-title">
           <span class="project-number">02</span>
           <div>
             <h3 class="project-name" id="poolit-title"><a href="https://poolit.site" target="_blank" rel="noopener noreferrer">Poolit</a></h3>
-            <p class="project-what">Recurring group expenses are still managed through manual transfers, reminders and spreadsheets. I'm building Poolit to make shared recurring payments easier, starting with eligible group and family subscription plans. I lead the payment architecture behind contribution tracking, collections, reconciliation and payouts.</p>
+            <p class="project-what">Poolit helps groups manage recurring shared expenses, starting with group and family subscription plans. I lead the backend and payment architecture, including contribution ledgers, bank-transfer collections, idempotent payment confirmation, reconciliation and payout workflows.</p>
           </div>
-          <div class="work-side"><span class="subhead">Fintech · Pre-launch</span>Payment APIs, virtual accounts, webhooks, transaction ledgers<strong>Backend &amp; payment architecture</strong></div>
+          <div class="work-side"><span class="subhead">Fintech · In development</span>Payment APIs, virtual accounts, webhooks, transaction ledgers<strong>Backend &amp; payment architecture</strong></div>
           <a class="visit" href="https://poolit.site" target="_blank" rel="noopener noreferrer" aria-label="Visit Poolit">↗</a>
         </article>
         <article class="work-row" aria-labelledby="petgyro-title">
           <span class="project-number">03</span>
           <div>
             <h3 class="project-name" id="petgyro-title"><a href="https://petgyro.com" target="_blank" rel="noopener noreferrer">Petgyro</a></h3>
-            <p class="project-what">A platform that helps pet owners discover relevant products and informed guidance. I built the editorial and product-discovery infrastructure, from publishing and administration tools to the API, database, frontend and production deployment.</p>
+            <p class="project-what">An editorial and product-discovery platform for pet owners. I built the publishing tools, product search, role-based administration, API and frontend, and deployed the application to production.</p>
           </div>
           <div class="work-side"><span class="subhead">Live product</span>Next.js, FastAPI, PostgreSQL, Docker<strong>Full-stack delivery</strong></div>
           <a class="visit" href="https://petgyro.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Petgyro">↗</a>
@@ -133,7 +133,7 @@
         <div class="oss-header">
           <div>
             <span class="section-no">Contributions / Beyond my own repositories</span>
-            <h3 id="oss-title">Working in other <em>codebases.</em></h3>
+            <h3 id="oss-title">Open-source <em>contributions.</em></h3>
           </div>
           <p>Some of my open-source work lives in repositories maintained by other teams. These are specific pull requests that were reviewed and merged.</p>
         </div>
@@ -166,7 +166,7 @@
       <div class="section-title-row">
         <span class="section-no">02 / AI &amp; agent systems</span>
         <div>
-          <h2 class="section-title" id="ai-title">Beyond the <em>prompt.</em></h2>
+          <h2 class="section-title" id="ai-title">AI &amp; <em>agent systems.</em></h2>
           <p class="section-note">My AI work centers on the engineering around language models: persistent memory, retrieval, context construction, agent workflows and ways to test whether they work.</p>
         </div>
       </div>
@@ -175,7 +175,7 @@
           <span class="chain-index">01 / Agent memory</span>
           <div>
             <h3><a href="https://github.com/jerrygeorge360/mira" target="_blank" rel="noopener noreferrer">MIRA</a></h3>
-            <p>MIRA is designed as a model-independent memory layer for developers building agents that need continuity across sessions. It combines durable observations, typed graph relationships, correction-aware facts, retrieval and memory consolidation. Instead of replaying entire conversations, the runtime reconstructs relevant context with traceable evidence through APIs and MCP.</p>
+            <p>I designed MIRA to separate an agent's memory from its model and chat history. Observations are stored with semantic, temporal, causal and entity relationships. Retrieval combines vector and keyword search with graph traversal; consolidation and correction handling help manage what the agent retains. Developers integrate through an API or MCP.</p>
             <span class="chain-stack">Python · FastAPI · LLM providers · ChromaDB · graph memory · MCP</span>
           </div>
           <a class="chain-link" href="https://github.com/jerrygeorge360/mira" target="_blank" rel="noopener noreferrer" aria-label="View MIRA project">Source ↗</a>
@@ -214,7 +214,7 @@
       <div class="section-title-row">
         <span class="section-no">03 / Blockchain engineering</span>
         <div>
-          <h2 class="section-title" id="blockchain-title">Under the hood, <em>on-chain.</em></h2>
+          <h2 class="section-title" id="blockchain-title">Blockchain <em>engineering.</em></h2>
           <p class="section-note">I've spent a lot of time with wallets, transaction flows, smart contracts and the infrastructure around them. These projects span different chains and different kinds of engineering problems.</p>
         </div>
       </div>
@@ -305,7 +305,7 @@
         <div class="section-title-row">
           <span class="section-no">05 / Experience</span>
           <div>
-            <h2 id="experience-title" class="section-title">Where the work <em>gets real.</em></h2>
+            <h2 id="experience-title" class="section-title">Professional <em>experience.</em></h2>
             <p class="section-note">I've worked on production APIs, web applications and a range of client projects. Different systems, similar engineering questions.</p>
           </div>
         </div>
@@ -342,7 +342,7 @@
       <div class="about-grid">
         <span class="section-no">06 / A bit about me</span>
         <div>
-          <h2 id="about-title" class="section-title" style="margin-bottom:43px">Curiosity beyond <em>the code.</em></h2>
+          <h2 id="about-title" class="section-title" style="margin-bottom:43px">Engineering <em>background.</em></h2>
           <div class="about-content">
             <p class="about-statement">I studied mechanical engineering. These days, I write software—but the habit of <em>measuring, testing and figuring things out</em> has stayed with me.</p>
             <div>
@@ -360,11 +360,11 @@
     <section id="contact" class="shell contact-section" aria-labelledby="contact-title">
       <div class="contact-top">
         <span class="section-no">07 / Contact</span>
-        <p class="contact-lead">Something interesting in mind?</p>
+        <p class="contact-lead">Get in touch.</p>
       </div>
       <h2 id="contact-title" class="contact-title"><a href="mailto:jerrygithub360@gmail.com?subject=Hello%20Jerry">Let's talk ↗</a></h2>
       <div class="contact-bottom site-footer">
-        <span>© 2026 Jerry George. Made for the web, not a pitch deck.</span>
+        <span>© 2026 Jerry George.</span>
         <div class="footer-links">
           <a href="mailto:jerrygithub360@gmail.com">Email</a>
           <a href="https://github.com/jerrygeorge360" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
